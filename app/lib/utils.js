@@ -104,7 +104,7 @@ export const checkForFFPrivate = async () => {
 };
 
 export const resolveUserTag = (name, discriminator) => {
-  if (discriminator.toString() === '0') {
+  if (!discriminator || discriminator.toString() === '0') {
     return name;
   }
   return `${name}#${discriminator.toString().padStart(4, '0')}`;
