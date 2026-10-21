@@ -38,5 +38,8 @@
   "engines": {
     "node": ">=14"
   },
+  "overrides": {
+    "@remix-run/web-fetch": "4.3.6"
+  },
   "sideEffects": false
 }
